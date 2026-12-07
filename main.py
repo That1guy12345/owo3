@@ -84,6 +84,7 @@ def calculate(state: State, element: str) ->Page:
                     
             
             if sex[index1+1:index2] == element:
+                save = sex[index1+1:index2]
                 found = True
                 state.total = state.total + float(sex[index4+1:index3])
                                             # for example Hydrogen,
@@ -103,7 +104,7 @@ def calculate(state: State, element: str) ->Page:
             # print(sex[index1+1:index2]) This is the Element symbol
     
         return Page(state, [
-                        "element added to your compound! do you want to keep going?"
+                        save + " added to your compound! do you want to keep going?"
                         ,
                         Button("keep going", "index")
                         ])
