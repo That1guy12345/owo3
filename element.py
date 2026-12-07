@@ -1,0 +1,10 @@
+ 1 : Hydrogen (H): 1.008 g/mol
+ 2 : Helium (He): 4.0026 g/mol
+ 3 : Lithium (Li): 6.94 g/mol
+ 4 : Beryllium (Be): 9.0122 g/mol
+ 5 : Boron (B): 10.81 g/mol
+ 6 : Carbon (C): 12.011 g/mol
+ 7 : Nitrogen (N): 14.007 g/mol
+ 8 : Oxygen (O): 15.999 g/mol
+ 9 : Fluorine (F): 18.998 g/mol
+ 10 : Neon (Ne): 20.180 g/mol
